@@ -28,6 +28,13 @@
   ul.facts li { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px 18px; }
   ul.facts b { display:block; font-size:20px; }
   ul.facts span { color:var(--muted); font-size:14px; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:40px; }
+  p.body { color:var(--muted); font-size:17px; max-width:720px; }
+  ul.ticks { list-style:none; color:var(--muted); font-size:17px; }
+  ul.ticks li { padding-left:22px; position:relative; margin-bottom:6px; }
+  ul.ticks li::before { content:""; position:absolute; left:0; top:.6em; width:8px; height:8px; background:var(--text); transform:rotate(45deg); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tags span { background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:14px; }
   .contact { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:28px; }
   .contact p { color:var(--muted); }
   .contact a.mail { display:inline-block; margin-top:10px; font-size:20px; font-weight:600; }
@@ -59,6 +66,35 @@
       <li><b>512 px</b><span>icon size</span></li>
       <li><b>More coming</b></li>
     </ul>
+  </section>
+
+  <section id="about">
+    <div class="cols">
+      <div>
+        <h2>What's inside</h2>
+        <p class="body">Every icon is a 512 &times; 512 px sprite, ready to drop into Unity. Each of the 32 themes is a complete set rather than a handful of samples: attacks, spells, buffs, debuffs, gear, gold and cards, all painted in one style so they sit together on the same screen.</p>
+      </div>
+      <div>
+        <h2>Built for</h2>
+        <ul class="ticks">
+          <li>Card games and deckbuilders</li>
+          <li>RPG skill bars and spell books</li>
+          <li>Roguelike upgrades, relics and loot</li>
+          <li>Status effects, buffs and debuffs</li>
+          <li>Shop, inventory and reward screens</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>32 themes</h2>
+    <div class="tags"><span>Arcane</span><span>Bard</span><span>Beastmaster</span><span>Bladedancer</span><span>Blood</span><span>Bramblewarden</span><span>Chronomancer</span><span>Crystal</span><span>Curses</span><span>Demonic</span><span>Desert</span><span>Druid</span><span>Earth</span><span>Fey</span><span>Fire</span><span>Forge</span><span>Galaxy</span><span>Hexweaver</span><span>Ice</span><span>Illusion</span><span>Light</span><span>Lightning</span><span>Monk</span><span>Necromancer</span><span>Plaguebringer</span><span>Priest</span><span>Scribe</span><span>Shared</span><span>Spirit</span><span>Void</span><span>Water</span><span>Wind</span></div>
+  </section>
+
+  <section>
+    <h2>One look, start to finish</h2>
+    <p class="body">Mixing packs from different artists makes a game look stitched together. Here every theme shares the same bold shapes, glowing colour and painterly finish, so a fire spell, a frost relic and a gold reward all look like they belong to the same game.</p>
   </section>
 
   <section id="gallery">
